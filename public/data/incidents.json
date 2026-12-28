@@ -1,0 +1,768 @@
+[
+  {
+    "id": "BT050",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Singapore",
+    "institution": "Maybank Singapore (Maybank2u SG)",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "About 1,160 customers affected by unauthorised activities, of which 138 experienced unauthorised fund transfers amounting to S$227,000, per Maybank",
+    "summary": "Maybank Singapore said it detected unusual account activity on 24 December and restricted Maybank2u SG web banking from 25 December. It also lowered transfer limits. Mobile banking, cards and ATMs stayed available. On 27 December the bank said investigations were ongoing.",
+    "source_url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+    "source_name": "Maybank Singapore notice, 27 Dec 2026",
+    "sources": [
+      {
+        "type": "Official",
+        "name": "Maybank Singapore notice, 27 Dec 2026",
+        "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+      },
+      {
+        "type": "News",
+        "name": "CNA",
+        "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+      },
+      {
+        "type": "X",
+        "name": "The Straits Times on X, 27 Dec 2026",
+        "url": "https://x.com/straits_times/status/2137206273607074146"
+      },
+      {
+        "type": "News",
+        "name": "The Straits Times, 27 Dec 2026",
+        "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000"
+      }
+    ],
+    "live": true,
+    "live_basis": "Maybank notice dated 27 December 2026 says web banking access has been restricted since 25 December and investigations are ongoing.",
+    "status": "live",
+    "status_as_of": "2026-12-27"
+  },
+  {
+    "id": "BT051",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Malaysia",
+    "institution": "Maybank Malaysia (Maybank2u web)",
+    "event_type": "Service disruption",
+    "people_or_accounts_affected": "",
+    "summary": "Maybank made Maybank2u web unavailable as a precaution against evolving cyber incidents. The Star reported on 24 December that the site would stay unavailable until 8am on 26 December. The bank later said it would remain unavailable until further notice and cut daily overseas transfer and FPX limits from 26 December. On 27 December Maybank told a customer on X that maintenance was still ongoing until further notice. The MAE app, ATMs and branches stayed available.",
+    "source_url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/m2u-availability-and-revised-transaction-limits.page",
+    "source_name": "Maybank Malaysia announcement, 25 Dec 2026",
+    "sources": [
+      {
+        "type": "Official",
+        "name": "Maybank Malaysia announcement, 25 Dec 2026",
+        "url": "https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/announcements/2026/december/m2u-availability-and-revised-transaction-limits.page"
+      },
+      {
+        "type": "X",
+        "name": "Maybank on X, 26 Dec 2026",
+        "url": "https://x.com/MyMaybank/status/2136497779820400916"
+      },
+      {
+        "type": "News",
+        "name": "Malay Mail",
+        "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533"
+      },
+      {
+        "type": "X",
+        "name": "Maybank on X, 27 Dec 2026",
+        "url": "https://x.com/MyMaybank/status/2137153998448624032"
+      },
+      {
+        "type": "X",
+        "name": "The Star on X, 25 Dec 2026",
+        "url": "https://x.com/staronline/status/2136341243365937564"
+      },
+      {
+        "type": "X",
+        "name": "Malay Mail on X, 26 Dec 2026",
+        "url": "https://x.com/malaymail/status/2136859593263161840"
+      },
+      {
+        "type": "News",
+        "name": "The Star, 24 Dec 2026",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/24/maybank2u-website-unavailable-until-dec-26"
+      },
+      {
+        "type": "News",
+        "name": "Lowyat.NET, 26 Dec 2026",
+        "url": "https://www.lowyat.net/2026/412239/maybank2u-offline-until-further-notice/"
+      }
+    ],
+    "live": true,
+    "live_basis": "Maybank on X on 27 December 2026 said Maybank2u maintenance was still ongoing until further notice.",
+    "status": "live",
+    "status_as_of": "2026-12-27"
+  },
+  {
+    "id": "BT052",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Greece",
+    "institution": "Snappi",
+    "event_type": "Data breach",
+    "people_or_accounts_affected": "Personal information of 20,737 customers may have been affected, per Snappi",
+    "summary": "Snappi said it was the target of a cyber security incident on 24 December 2026. Data that may have been affected includes customer identity and contact details, and in some cases account, transaction, loan or card details. The bank said services were operating as normal and it had seen no evidence that customer money was affected.",
+    "source_url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/",
+    "source_name": "Snappi announcement, 25 Dec 2026",
+    "sources": [
+      {
+        "type": "Official",
+        "name": "Snappi announcement, 25 Dec 2026",
+        "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/"
+      },
+      {
+        "type": "X",
+        "name": "eKathimerini on X, 26 Dec 2026",
+        "url": "https://x.com/ekathimerini/status/2136735875895579063"
+      },
+      {
+        "type": "X",
+        "name": "SKAI.gr on X, 25 Dec 2026",
+        "url": "https://x.com/skaigr/status/2136461304961421700"
+      },
+      {
+        "type": "News",
+        "name": "eKathimerini, 26 Dec 2026",
+        "url": "https://www.ekathimerini.com/economy/1325577/snappi-targeted-in-cyberattack-data-of-20737-customers-may-be-affected/"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT053",
+    "date": "2026-12-09",
+    "date_precision": "day",
+    "country": "Australia",
+    "institution": "National Australia Bank",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "NAB said a distributed denial-of-service attack disrupted internet banking and mobile app services. The bank said there was no evidence that customer accounts or data had been compromised. The Sydney Morning Herald reported that access was restored after almost five hours.",
+    "source_url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-2026-12-09/",
+    "source_name": "Reuters",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Reuters",
+        "url": "https://www.reuters.com/5f374b32b07b/world/asia-pacific/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-2026-12-09/"
+      },
+      {
+        "type": "News",
+        "name": "The Sydney Morning Herald",
+        "url": "https://www.smh.com.au/business/consumer-affairs/nab-outage-hits-thousands-of-customers-as-internet-banking-goes-down-20261209-p61l7p.html"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT054",
+    "date": "2026-12-01",
+    "date_precision": "day",
+    "country": "France",
+    "institution": "Bred Banque Populaire",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "Bred Banque Populaire said it was hit by a cyberattack on 1 December and temporarily suspended access to its online banking portal and mobile app. Certain operations were also suspended. The bank said it had not identified any financial impact or fraud at that stage.",
+    "source_url": "https://www.reuters.com/5f374b32b07b/technology/french-bank-bred-banque-populaire-hit-by-cyberattack-december-1-2026-12-02/",
+    "source_name": "Reuters",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Reuters",
+        "url": "https://www.reuters.com/5f374b32b07b/technology/french-bank-bred-banque-populaire-hit-by-cyberattack-december-1-2026-12-02/"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT055",
+    "date": "2026-12-20",
+    "date_precision": "day",
+    "country": "Bangladesh",
+    "institution": "Multiple Bangladeshi banks",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "The Daily Star reported that at least 25 Bangladeshi banks suspended or restricted digital services, most citing cyber threats. On 24 December UNB reported that Bangladesh Bank would not allow banks to fully resume digital services until cybersecurity was ensured and clearance received from the National Cyber Security Agency. The Business Standard reported on 27 December that digital services at more than half of banks had been restored, while the remaining banks were gradually working to resume operations.",
+    "source_url": "https://www.thedailystar.net/business/news/banks-bangladesh-resume-online-services-4371106",
+    "source_name": "The Daily Star, 27 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "The Business Standard, 27 Dec 2026",
+        "url": "https://www.tbsnews.net/economy/banking/most-banks-restore-digital-banking-services-bkash-nagad-fully-operational-1644326"
+      },
+      {
+        "type": "News",
+        "name": "The Daily Star, 27 Dec 2026",
+        "url": "https://www.thedailystar.net/business/news/banks-bangladesh-resume-online-services-4371106"
+      },
+      {
+        "type": "News",
+        "name": "The Daily Star, 24 Dec 2026",
+        "url": "https://www.thedailystar.net/news/bangladesh/news/banks-nbfis-ordered-trace-losses-repay-clients-4368131"
+      },
+      {
+        "type": "News",
+        "name": "The Daily Star, 20 Dec 2026",
+        "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
+      },
+      {
+        "type": "News",
+        "name": "The Daily Star, 21 Dec 2026",
+        "url": "https://www.thedailystar.net/business/news/customers-lose-digital-access-25-banks-curb-services-precaution-4365911"
+      },
+      {
+        "type": "X",
+        "name": "The Daily Star on X, 21 Dec 2026",
+        "url": "https://x.com/dailystarnews/status/2134880159207711093"
+      },
+      {
+        "type": "X",
+        "name": "bdnews24.com on X, 21 Dec 2026",
+        "url": "https://x.com/bdnews24com/status/2135001088017539331"
+      },
+      {
+        "type": "X",
+        "name": "UNB on X, 24 Dec 2026",
+        "url": "https://x.com/unbnewsroom/status/2136085665901408405"
+      }
+    ],
+    "status": "live",
+    "status_as_of": "2026-12-27",
+    "live": true,
+    "live_basis": "The Business Standard on 27 December 2026 reported that remaining banks were still gradually working to resume digital operations."
+  },
+  {
+    "id": "BT056",
+    "date": "2026-12-26",
+    "date_precision": "day",
+    "country": "Croatia",
+    "institution": "Hrvatska poštanska banka (HPB)",
+    "event_type": "Service disruption",
+    "people_or_accounts_affected": "",
+    "summary": "HPB told customers that internet and mobile banking, e-Građani login with HPB credentials, and PSD2 interfaces were unavailable, and that online card payments might also be affected. The bank later said card payments at shops and its ATM network were working, and that full digital service was expected during Monday, 28 December. It did not confirm a cyberattack. Dnevno reported on 27 December that the bank was still pointing to that Monday for full digital service.",
+    "source_url": "https://www.dnevno.hr/gospodarstvo-i-turizam/sve-vise-problema-u-hrvatskim-bankama-pojavile-se-informacije-o-mogucem-napadu-3507538/",
+    "source_name": "Dnevno.hr, 27 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Dnevno.hr, 27 Dec 2026",
+        "url": "https://www.dnevno.hr/gospodarstvo-i-turizam/sve-vise-problema-u-hrvatskim-bankama-pojavile-se-informacije-o-mogucem-napadu-3507538/"
+      },
+      {
+        "type": "News",
+        "name": "ICT Business, 26 Dec 2026",
+        "url": "https://www.ictbusiness.info/internet/hpb-kartice-i-bankomati-rade-digitalne-usluge-trebale-bi-proraditi-u-ponedjeljak"
+      },
+      {
+        "type": "News",
+        "name": "Index.hr, 26 Dec 2026",
+        "url": "https://www.index.hr/vijesti/clanak/ne-radi-internetsko-i-mobilno-bankarstvo-hpba/2872838.aspx"
+      }
+    ],
+    "live": true,
+    "live_basis": "Dnevno.hr on 27 December 2026 reported that HPB still expected full digital service during Monday, 28 December 2026.",
+    "status": "live",
+    "status_as_of": "2026-12-27"
+  },
+  {
+    "id": "BT057",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "Bank of India",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "Bank of India said it detected an attempted cyber incident in its internet banking transaction flow, with credentials of a few customers suspected to have been compromised. It suspended fund transfers and beneficiary additions across retail internet, mobile and corporate internet banking. Moneycontrol reported on 24 December that internet banking would stay unavailable until further notice. India Today reported on 25 December that those services remained suspended. Bloomberg described the episode as an attempted data breach.",
+    "source_url": "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html",
+    "source_name": "Business Standard, 25 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Business Standard, 25 Dec 2026",
+        "url": "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html"
+      },
+      {
+        "type": "News",
+        "name": "India Today, 25 Dec 2026",
+        "url": "https://www.indiatoday.in/technology/news/story/bank-of-india-suspends-online-transfers-qr-payments-after-cyberattack-attempt-full-story-in-5-points-3068739-2026-12-25"
+      },
+      {
+        "type": "News",
+        "name": "The Economic Times, 24 Dec 2026",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms"
+      },
+      {
+        "type": "News",
+        "name": "Moneycontrol, 24 Dec 2026",
+        "url": "https://www.moneycontrol.com/news/business/banks/bank-of-india-temporarily-suspends-digital-banking-services-amid-suspected-cyber-breach-14111142.html"
+      },
+      {
+        "type": "X",
+        "name": "Moneycontrol on X, 24 Dec 2026",
+        "url": "https://x.com/moneycontrolcom/status/2136139080740278358"
+      },
+      {
+        "type": "X",
+        "name": "Bloomberg on X, 25 Dec 2026",
+        "url": "https://x.com/business/status/2136308717532422485"
+      }
+    ],
+    "live": true,
+    "live_basis": "Business Standard on 25 December 2026 reported that Bank of India said internet banking would remain temporarily unavailable until further notice, and India Today the same day said the suspended services were still suspended.",
+    "status": "live",
+    "status_as_of": "2026-12-27"
+  },
+  {
+    "id": "BT058",
+    "date": "2026-12-22",
+    "date_precision": "day",
+    "country": "Luxembourg",
+    "institution": "BGL BNP Paribas",
+    "event_type": "Service disruption",
+    "people_or_accounts_affected": "",
+    "summary": "BGL BNP Paribas suspended access to its website on the evening of 22 December after detecting unusual connections. Customers also had difficulty using the mobile apps. The bank described the step as precautionary and had not confirmed a cyberattack.",
+    "source_url": "https://en.paperjam.lu/article/a-tense-christmas-at-bgl-bnp-paribas",
+    "source_name": "Paperjam",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Paperjam",
+        "url": "https://en.paperjam.lu/article/a-tense-christmas-at-bgl-bnp-paribas"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT059",
+    "date": "2026-12-20",
+    "date_precision": "day",
+    "country": "Portugal",
+    "institution": "Caixa Geral de Depósitos",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "A cyberattack affected Caixa Geral de Depósitos digital channels. SIC Notícias reported on 21 December that the bank was gradually restoring services. On 24 December SIC Notícias, CNN Portugal and RTP reported that the CGD app and home banking were working again, and that customer assets were not affected.",
+    "source_url": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/homebanking/caixa-geral-de-depositos-garante-que-servicos-digitais-ja-estao-disponiveis/20261224/6b2cf4460cf294b9345ef137",
+    "source_name": "CNN Portugal, 24 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "CNN Portugal, 24 Dec 2026",
+        "url": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/homebanking/caixa-geral-de-depositos-garante-que-servicos-digitais-ja-estao-disponiveis/20261224/6b2cf4460cf294b9345ef137"
+      },
+      {
+        "type": "News",
+        "name": "RTP",
+        "url": "https://www.rtp.pt/noticias/economia/servicos-digitais-da-caixa-geral-de-depositos-ja-estao-disponiveis_n1787612"
+      },
+      {
+        "type": "News",
+        "name": "SIC Notícias, 24 Dec 2026",
+        "url": "https://sicnoticias.pt/economia/2026-12-24-app-e-homebanking-da-caixa-geral-de-depositos-ja-estao-a-funcionar-5c1b310a"
+      },
+      {
+        "type": "X",
+        "name": "SIC Notícias on X, 24 Dec 2026",
+        "url": "https://x.com/SICNoticias/status/2136043382338212109"
+      },
+      {
+        "type": "X",
+        "name": "SIC Notícias on X, 21 Dec 2026",
+        "url": "https://x.com/SICNoticias/status/2135121183443976564"
+      }
+    ],
+    "status": "resolved",
+    "status_as_of": "2026-12-27"
+  },
+  {
+    "id": "BT060",
+    "date": "2026-12-17",
+    "date_precision": "day",
+    "country": "South Korea",
+    "institution": "Standard Chartered Bank Korea",
+    "event_type": "Data breach",
+    "people_or_accounts_affected": "Personal credit information of 236 customers, per SC Bank Korea as reported by The Korea Times",
+    "summary": "The Korea Times reported that SC Bank Korea said unusual access attempts on an internet banking add-on service exposed personal credit information of 236 customers, including internet banking user numbers and deposit account numbers. The bank suspended the affected service.",
+    "source_url": "https://www.koreatimes.co.kr/business/banking-finance/20261217/woori-sc-bank-korea-hit-by-data-breaches-amid-lingering-ai-hacking-threats",
+    "source_name": "The Korea Times",
+    "sources": [
+      {
+        "type": "News",
+        "name": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/banking-finance/20261217/woori-sc-bank-korea-hit-by-data-breaches-amid-lingering-ai-hacking-threats"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT061",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "South Korea",
+    "institution": "NICE Information & Telecommunication",
+    "event_type": "Payment disruption",
+    "people_or_accounts_affected": "",
+    "summary": "The Asia Business Daily reported that card payments through NICE Information & Telecommunication's network were blocked for about 30 minutes around lunchtime on 24 December. The company said the disruption was not hacking and that the network had been restored.",
+    "source_url": "https://view.asiae.co.kr/en/article/2026122417531055344",
+    "source_name": "The Asia Business Daily",
+    "sources": [
+      {
+        "type": "News",
+        "name": "The Asia Business Daily",
+        "url": "https://view.asiae.co.kr/en/article/2026122417531055344"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT062",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Malaysia",
+    "institution": "RHB Bank",
+    "event_type": "Outage",
+    "people_or_accounts_affected": "",
+    "summary": "RHB said its internet and mobile banking services had intermittent disruptions on 24 December. New Straits Times later reported the same day that both services were back online. The bank said customer banking information remained safe.",
+    "source_url": "https://www.nst.com.my/news/nation/2026/12/1605717/rhb-restores-internet-mobile-banking-services-after-disruption",
+    "source_name": "New Straits Times",
+    "sources": [
+      {
+        "type": "News",
+        "name": "New Straits Times",
+        "url": "https://www.nst.com.my/news/nation/2026/12/1605717/rhb-restores-internet-mobile-banking-services-after-disruption"
+      },
+      {
+        "type": "News",
+        "name": "SoyaCincau",
+        "url": "https://soyacincau.com/2026/12/24/rhb-bank-online-portal-mobile-banking-app-are-currently-down-xrs/"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT063",
+    "date": "2026-12-23",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "Indian Bank",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "About 1.2 crore internet banking customers, per Indian Bank as reported by Business Standard",
+    "summary": "Indian Bank said bot-based malicious traffic targeted its internet banking platform, and that it temporarily disabled the service for security scanning. Business Standard reported on 23 December that retail and corporate internet banking had been restored. The mobile app IndSMART stayed available.",
+    "source_url": "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html",
+    "source_name": "Business Standard",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT064",
+    "date": "2026-12-14",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "Bank of Maharashtra",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "1,113 transactions involving Rs 92,54,71,502, per the bank complaint as reported by The Economic Times",
+    "summary": "The Economic Times reported that 1,113 fraudulent transactions worth Rs 92,54,71,502 moved from Bank of Maharashtra accounts, including those of Maharashtra's Mukhya Mantri Gram Sadak Yojana and the BCCI, between 14 and 17 December. Police said the accused attacked the bank's servers and systems. By 20 December the bank had returned Rs 86.14 crore to the roads scheme and Rs 3.92 crore to the BCCI.",
+    "source_url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms",
+    "source_name": "The Economic Times, 20 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "The Economic Times, 20 Dec 2026",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms"
+      }
+    ],
+    "status": "unknown"
+  },
+  {
+    "id": "BT065",
+    "date": "2026-12-27",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "Saraswat Bank",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "Saraswat Bank said its digital channels, including retail and corporate mobile and internet banking and its website, were temporarily put on hold as a precaution because of a cyber incident. It said no customer account was affected and that services would be restored shortly.",
+    "status": "live",
+    "status_as_of": "2026-12-27",
+    "live": true,
+    "live_basis": "Saraswat Bank on X on 27 December 2026 said its digital channels were temporarily on hold and would be restored shortly.",
+    "source_url": "https://x.com/SaraswatBank/status/2137081784768901266",
+    "source_name": "Saraswat Bank on X, 27 Dec 2026",
+    "sources": [
+      {
+        "type": "X",
+        "name": "Saraswat Bank on X, 27 Dec 2026",
+        "url": "https://x.com/SaraswatBank/status/2137081784768901266"
+      },
+      {
+        "type": "X",
+        "name": "PTI on X, 27 Dec 2026",
+        "url": "https://x.com/PTI_News/status/2137172175035756997"
+      },
+      {
+        "type": "X",
+        "name": "Moneycontrol on X, 27 Dec 2026",
+        "url": "https://x.com/moneycontrolcom/status/2137177418935013377"
+      },
+      {
+        "type": "News",
+        "name": "PTI, 27 Dec 2026",
+        "url": "https://www.ptinews.com/story/business/saraswat-bank-shuts-online-banking-channels-due-to-cyber-incident/4399977"
+      },
+      {
+        "type": "News",
+        "name": "Moneycontrol, 27 Dec 2026",
+        "url": "https://www.moneycontrol.com/banking/saraswat-bank-suspends-online-banking-services-after-cyber-incident-says-no-customer-accounts-affected-article-14111962.html"
+      }
+    ]
+  },
+  {
+    "id": "BT066",
+    "date": "2026-12-27",
+    "date_precision": "day",
+    "country": "Cyprus",
+    "institution": "Bank of Cyprus",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "Bank of Cyprus temporarily suspended Web Banking, the Joey app and certain insurance services after detecting suspicious activity that may be connected to a cyberattack. Cyprus Mail reported that the bank said the incident had been contained, with no indications of a personal data leak or unauthorised transactions. Mobile banking and cards kept working, and the bank said services would be restored after security checks.",
+    "status": "live",
+    "status_as_of": "2026-12-27",
+    "live": true,
+    "live_basis": "Cyprus Mail on 27 December 2026 reported that Bank of Cyprus had suspended those services and would restore them after security checks.",
+    "source_url": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack",
+    "source_name": "Cyprus Mail, 27 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Cyprus Mail, 27 Dec 2026",
+        "url": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+      },
+      {
+        "type": "X",
+        "name": "Cyprus Mail on X, 27 Dec 2026",
+        "url": "https://x.com/cyprusmail/status/2137121320684994720"
+      }
+    ]
+  },
+  {
+    "id": "BT067",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Ghana",
+    "institution": "GTBank Ghana",
+    "event_type": "Payment disruption",
+    "people_or_accounts_affected": "",
+    "summary": "GTBank Ghana said its app and USSD were up except for mobile money, and pointed customers to ATMs. On 26 December it again said it was having challenges with mobile money, and later that day said it was working to ensure all services were fully restored. 3News reported on 25 December that mobile money was still down.",
+    "status": "live",
+    "status_as_of": "2026-12-27",
+    "live": true,
+    "live_basis": "GTBank Ghana on X on 26 December 2026 said it was still working to restore mobile money and other services. No later restoration notice was found.",
+    "source_url": "https://x.com/GTBankGhana/status/2136923294628507848",
+    "source_name": "GTBank Ghana on X, 26 Dec 2026",
+    "sources": [
+      {
+        "type": "X",
+        "name": "GTBank Ghana on X, 26 Dec 2026",
+        "url": "https://x.com/GTBankGhana/status/2136923294628507848"
+      },
+      {
+        "type": "X",
+        "name": "GTBank Ghana on X, 26 Dec 2026 morning",
+        "url": "https://x.com/GTBankGhana/status/2136742765644108198"
+      },
+      {
+        "type": "X",
+        "name": "GTBank Ghana on X, 25 Dec 2026",
+        "url": "https://x.com/GTBankGhana/status/2136504655127736785"
+      },
+      {
+        "type": "X",
+        "name": "3News on X, 25 Dec 2026",
+        "url": "https://x.com/3NewsGH/status/2136538367915422058"
+      },
+      {
+        "type": "News",
+        "name": "3News, 25 Dec 2026",
+        "url": "https://3news.com/business/banking/gtbank-ghana-mobile-money-down-christmas"
+      }
+    ]
+  },
+  {
+    "id": "BT068",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Cambodia",
+    "institution": "Several Cambodian banks and the National Bank of Cambodia",
+    "event_type": "Payment disruption",
+    "people_or_accounts_affected": "",
+    "summary": "The National Bank of Cambodia imposed a temporary cap on interbank KHQR transfers after attacks on banks. The Nation reported that hackers gained control of several banks' computer systems and moved money out of customers' accounts, and that from 25 December each interbank QR transaction was limited to 2 million riel, about US$500, for about two weeks.",
+    "status": "live",
+    "status_as_of": "2026-12-27",
+    "live": true,
+    "live_basis": "The Nation reported that the two-week interbank QR cap took effect on 25 December 2026 and was expected to remain until around 8 January 2027.",
+    "source_url": "https://www.nationthailand.com/business/banking-finance/40075049",
+    "source_name": "The Nation, 25 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "The Nation, 25 Dec 2026",
+        "url": "https://www.nationthailand.com/business/banking-finance/40075049"
+      },
+      {
+        "type": "X",
+        "name": "Khmer Times on X, 25 Dec 2026",
+        "url": "https://x.com/KhmerTimes/status/2136366333046485476"
+      },
+      {
+        "type": "X",
+        "name": "The Nation on X, 25 Dec 2026",
+        "url": "https://x.com/Thenationth/status/2136335890859659769"
+      }
+    ]
+  },
+  {
+    "id": "BT069",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "CSB Bank",
+    "event_type": "Cyber attack",
+    "people_or_accounts_affected": "",
+    "summary": "CSB Bank detected unauthorised transactions in certain customer accounts after a suspected cyber incident, according to a 24 December regulatory filing reported by Business Standard and Fortune India. It temporarily suspended some digital banking services and later said those services had been restored.",
+    "status": "resolved",
+    "status_as_of": "2026-12-27",
+    "source_url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html",
+    "source_name": "Business Standard, 24 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Business Standard, 24 Dec 2026",
+        "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+      },
+      {
+        "type": "X",
+        "name": "Fortune India on X, 24 Dec 2026",
+        "url": "https://x.com/FortuneIndia/status/2136150549653495843"
+      }
+    ]
+  },
+  {
+    "id": "BT070",
+    "date": "2026-12-26",
+    "date_precision": "day",
+    "country": "India",
+    "institution": "Karur Vysya Bank",
+    "event_type": "Service disruption",
+    "people_or_accounts_affected": "",
+    "summary": "Karur Vysya Bank briefly suspended its DLite mobile banking app as a precaution after detecting suspicious activity from certain IP addresses. Mint reported that the bank said the addresses were blocked, the app was working normally again, and no further suspicious activity had been detected.",
+    "status": "resolved",
+    "status_as_of": "2026-12-27",
+    "source_url": "https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html",
+    "source_name": "Mint, 26 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "Mint, 26 Dec 2026",
+        "url": "https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html"
+      },
+      {
+        "type": "X",
+        "name": "Mint on X, 26 Dec 2026",
+        "url": "https://x.com/livemint/status/2136702213322047857"
+      }
+    ]
+  },
+  {
+    "id": "BT071",
+    "date": "2026-12-24",
+    "date_precision": "day",
+    "country": "Uganda",
+    "institution": "Absa Bank Uganda",
+    "event_type": "Outage",
+    "people_or_accounts_affected": "",
+    "summary": "Absa Bank Uganda said a service disruption was affecting its mobile and internet banking, while ATMs, card terminals, agents and branches stayed available. Later on 24 December it told a customer on X that the issue had been resolved.",
+    "status": "resolved",
+    "status_as_of": "2026-12-27",
+    "source_url": "https://x.com/AbsaUganda/status/2136101600267534704",
+    "source_name": "Absa Bank Uganda on X, 24 Dec 2026",
+    "sources": [
+      {
+        "type": "X",
+        "name": "Absa Bank Uganda on X, 24 Dec 2026, resolved",
+        "url": "https://x.com/AbsaUganda/status/2136101600267534704"
+      },
+      {
+        "type": "X",
+        "name": "Absa Bank Uganda on X, 24 Dec 2026, disruption",
+        "url": "https://x.com/AbsaUganda/status/2135982602775318749"
+      }
+    ]
+  },
+  {
+    "id": "BT072",
+    "date": "2026-12-21",
+    "date_precision": "day",
+    "country": "Greece",
+    "institution": "DIAS",
+    "event_type": "Data breach",
+    "people_or_accounts_affected": "",
+    "summary": "DIAS, which manages Greece's interbank payment system, said it was targeted in a cyberattack involving AI tools. eKathimerini reported a limited leak of names, mobile numbers, tax numbers and IBANs. DIAS said no money was lost and payment services continued to operate, while the investigation continued.",
+    "status": "unknown",
+    "source_url": "https://www.ekathimerini.com/news/1325544/dias-interbank-payment-system-targeted-in-ai-assisted-cyberattack/",
+    "source_name": "eKathimerini, 24 Dec 2026",
+    "sources": [
+      {
+        "type": "News",
+        "name": "eKathimerini, 24 Dec 2026",
+        "url": "https://www.ekathimerini.com/news/1325544/dias-interbank-payment-system-targeted-in-ai-assisted-cyberattack/"
+      },
+      {
+        "type": "X",
+        "name": "Ta Nea on X, 24 Dec 2026",
+        "url": "https://x.com/ta_nea/status/2136090618682106359"
+      }
+    ]
+  },
+  {
+    "id": "BT073",
+    "date": "2026-12-21",
+    "date_precision": "day",
+    "country": "Italy",
+    "institution": "Nexi",
+    "event_type": "Data breach",
+    "people_or_accounts_affected": "Card data relating to about 42,000 transactions, per Nexi as reported by Il Sole 24 Ore",
+    "summary": "Nexi said it detected unauthorised access to one of its systems on 10 December and that some payment transaction data, including card details, had been taken. In a limited number of cases the CVV was also involved, and in fewer cases contact details. Il Sole 24 Ore reported on 25 December that Nexi said about 42,000 transactions were affected. Reuters and Bloomberg posted on X about the incident and Nexi's statement that it affected a limited number of transactions and customers.",
+    "status": "unknown",
+    "source_url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+    "source_name": "Nexi notice, 21 Dec 2026",
+    "sources": [
+      {
+        "type": "Official",
+        "name": "Nexi notice, 21 Dec 2026",
+        "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+      },
+      {
+        "type": "News",
+        "name": "Il Sole 24 Ore, 25 Dec 2026",
+        "url": "https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC"
+      },
+      {
+        "type": "X",
+        "name": "Reuters on X, 25 Dec 2026",
+        "url": "https://x.com/Reuters/status/2136503517342797925"
+      },
+      {
+        "type": "X",
+        "name": "Bloomberg on X, 26 Dec 2026",
+        "url": "https://x.com/business/status/2136770764086907127"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://banksdown.com/sitemap.xml
